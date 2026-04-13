@@ -1,0 +1,34 @@
+"""Central configuration for the autonomous navigation project."""
+
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+OUTPUT_DIR = PROJECT_ROOT / "outputs"
+SCREENSHOT_DIR = OUTPUT_DIR / "screenshots"
+VIDEO_DIR = OUTPUT_DIR / "videos"
+
+GRID_WIDTH = 20
+GRID_HEIGHT = 15
+CELL_SIZE = 40
+HUD_WIDTH = 300
+
+WINDOW_WIDTH = GRID_WIDTH * CELL_SIZE + HUD_WIDTH
+WINDOW_HEIGHT = GRID_HEIGHT * CELL_SIZE
+
+ROBOT_SPEED = 0.18
+REPLAN_INTERVAL = 8
+MAX_STEPS = 450
+FPS = 18
+
+BACKGROUND_COLOR = (240, 244, 248)
+GRID_COLOR = (210, 216, 224)
+OBSTACLE_COLOR = (255, 80, 60)
+DYNAMIC_OBSTACLE_COLOR = (220, 50, 40)
+ROBOT_COLOR = (0, 140, 255)
+GOAL_COLOR = (60, 200, 60)
+PATH_COLOR = (255, 220, 80)
+TRAIL_COLOR = (255, 200, 140)
+TEXT_COLOR = (35, 35, 35)
+HUD_COLOR = (248, 250, 252)
+
+TITLE = "AI-Based Autonomous Navigation System"
